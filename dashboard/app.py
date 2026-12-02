@@ -8,6 +8,7 @@ st.set_page_config(
     page_icon="🌱",
     layout="wide"
 )
+
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
